@@ -16,7 +16,6 @@ AI-assisted development.
 | **Visual–textual entailment** | Multimodal learning with DenseNet, BERT, and cross-attention | [Project and notebook](deep_learning_visual_entailment/) |
 | **Cap Face: my first vibe coding project** | Local GPU face replacement; directing Codex through problem framing, experimentation, and visual evaluation without manually writing or running code | [Code and case study](https://github.com/linfe754/cap-face) |
 | **Find Healthcare / Medical Navigator** | Australian healthcare-navigation prototype combining application-controlled routing, hybrid retrieval, external APIs, and cloud deployment | [Repository](https://github.com/linfe754/medical-navigator) · [Demo site](https://findhealthcare.au) |
-
 | **Social media analytics** | Historical exploration of Victorian flood place mentions and football-event sentiment and topics | [Studies and retrospective](https://github.com/linfe754/twitter_analysis) |
 
 ### AI-assisted engineering
