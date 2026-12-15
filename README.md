@@ -1,34 +1,58 @@
-# Data Science & AI Portfolio — Feng Lin
+# Data Science & AI Engineering Portfolio — Feng Lin
 
-This repository showcases selected examples of my work in data science, machine learning, and AI.  
-Due to confidentiality and data protection requirements, examples from professional work cannot be publicly shared.  
-Instead, this portfolio highlights academically developed projects that reflect advanced technical work assessed at high distinction level, demonstrating equivalent capability in model design, analytical reasoning, and reproducible development using open data.
+Selected projects spanning model evaluation, multimodal learning, and applied AI
+engineering. My focus is on framing problems, choosing suitable methods,
+evaluating evidence, and turning ideas into practical solutions.
 
----
+Professional work is not reproduced here because of confidentiality requirements.
+The portfolio combines academic research with independent projects, including
+AI-assisted development.
 
-## Repository Overview
-| Folder | Description |
-|--------|--------------|
-| **masters_thesis_summary/** | Contains the summary of my Master's research and associated evaluation framework code. Demonstrates large-scale modelling, evaluation, and automation using open datasets. |
-| **deep_learning_visual_entailment/** | Demonstrates multimodal deep learning using a DenseNet–BERT architecture for visual–textual entailment, originally developed for an academic research project. |
+## Selected projects
 
----
+| Project | Focus | Explore |
+| --- | --- | --- |
+| **Master's research: model evaluation** | Evaluation of language-model predictions and prompt aggregation, including Bayesian and entropy-weighted approaches | [Research summary and selected code](masters_thesis_summary/) |
+| **Visual–textual entailment** | Multimodal learning with DenseNet, BERT, and cross-attention | [Project and notebook](deep_learning_visual_entailment/) |
+| **Cap Face: my first vibe coding project** | Local GPU face replacement; directing Codex through problem framing, experimentation, and visual evaluation without manually writing or running code | [Code and case study](https://github.com/linfe754/cap-face) |
+| **Find Healthcare / Medical Navigator** | Australian healthcare-navigation prototype combining application-controlled routing, hybrid retrieval, external APIs, and cloud deployment | [Repository](https://github.com/linfe754/medical-navigator) · [Demo site](https://findhealthcare.au) |
 
-## Technical Domains
-- Machine Learning and Statistical Modelling  
-- Deep Learning (CNNs, Transformers, Cross-Attention Architectures)  
-- Model Evaluation and Reproducible Pipelines  
-- Simulation and Automation Frameworks  
-- Python, PyTorch, Tensorflow, scikit-learn, and RMIT Research Tools (AWS, AZURE, etc.) 
+### AI-assisted engineering
 
----
+Cap Face explores what coding by delegation enables when paired with my data
+science and engineering experience. Codex handled implementation; I directed
+the work and evaluated the results. The project records my experience rather
+than claiming that AI removes the need for knowledge or judgment. Its public
+repository contains code and documentation only, with no input or output media.
 
-## Open Data & Reproducibility
-All examples use **open, publicly available datasets** and reproducible configurations.  
-No institutional, confidential, or partner data are included.
+Find Healthcare explores a different engineering question: where conversational
+AI adds value, and where deterministic logic or existing services are more
+appropriate. It uses constrained healthcare-navigation responses, retrieval,
+Google Places and Routes, and an Azure deployment. It is a public prototype
+for navigation, not diagnosis, treatment, or personalised medical advice.
 
----
+## Areas of practice
 
-## License
-This portfolio is shared under the **MIT License**.  
-© Feng Lin, 2025. All rights retained by the author.
+- Machine learning, statistical reasoning, and model evaluation.
+- Multimodal deep learning and computer vision.
+- Retrieval-augmented generation, application routing, and API integration.
+- Reproducible environments, automation, testing, and deployment.
+- AI-assisted development guided by problem-solving and engineering judgment.
+
+## Scope and reproducibility
+
+The academic folders contain selected research materials and code excerpts.
+They are not complete, independently reproducible packages: the thesis
+evaluation scripts reference supporting modules and input CSVs that are not
+included. Project-specific setup requirements and limitations should be checked
+before attempting a run.
+
+The linked projects live in separate repositories with their own dependencies,
+asset exclusions, and reproduction boundaries. No confidential professional
+datasets are supplied here.
+
+## Licence
+
+See [LICENSE](LICENSE) for this repository's MIT licence. Linked repositories,
+third-party components, datasets, and research materials may have separate terms;
+this portfolio does not extend its licence to those external materials.
