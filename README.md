@@ -17,6 +17,8 @@ AI-assisted development.
 | **Cap Face: my first vibe coding project** | Local GPU face replacement; directing Codex through problem framing, experimentation, and visual evaluation without manually writing or running code | [Code and case study](https://github.com/linfe754/cap-face) |
 | **Find Healthcare / Medical Navigator** | Australian healthcare-navigation prototype combining application-controlled routing, hybrid retrieval, external APIs, and cloud deployment | [Repository](https://github.com/linfe754/medical-navigator) · [Demo site](https://findhealthcare.au) |
 
+| **Social media analytics** | Historical exploration of Victorian flood place mentions and football-event sentiment and topics | [Studies and retrospective](https://github.com/linfe754/twitter_analysis) |
+
 ### AI-assisted engineering
 
 Cap Face explores what coding by delegation enables when paired with my data
